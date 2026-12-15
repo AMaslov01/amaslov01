@@ -15,5 +15,5 @@ I am an early career ML Researcher and Engineer. BSc in Computer Technologies at
 | [Multimodal paper agent](https://github.com/AMaslov01/multimodal-paper-agent) | Retrieval over LaTeX sources, PDFs, and figures with optional vision analysis. |
 | [Zero-order fine-tuning](https://github.com/AMaslov01/Summer-Internship-Skoltech) | SPSA-based black-box fine-tuning of ResNet18 under a strict optimization budget. |
 
-**Highlights:** Research at Skoltech · FuSEP at USTC <br>
-**Core:** Python · PyTorch · LLM evaluation · Retrieval/RAG · ML experimentation
+**Highlights:** Research at Skoltech , FuSEP at USTC <br>
+**Core:** Python , PyTorch , LLM evaluation , Retrieval/RAG , ML experimentation
