@@ -1,4 +1,4 @@
-# Artemiy Maslov — AI/ML Research Engineer
+# Artemiy Maslov - AI/ML Research Engineer
 
 I build reliable LLM systems and applied ML pipelines, with a focus on evaluation,
 retrieval, and reproducible experimentation. BSc in Computer Technologies at ITMO
